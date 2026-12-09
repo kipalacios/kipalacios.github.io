@@ -6820,3 +6820,141 @@ article.mm-report { float: none; border-bottom: 0; margin: 0 auto; }
   font-size: 0.88em;
   overflow-wrap: anywhere;
 }
+
+/* ==========================================================================
+   Blog page as a news opinion page (_layouts/blog-index.liquid)
+   The newest post (.is-lead) is a wide featured story; every other post is
+   a horizontal row (small cover left, headline + dek + byline right),
+   separated by hairlines. Category filter reads as text tabs.
+   ========================================================================== */
+
+/* Text tabs instead of pills */
+.blog-filter {
+  gap: 0 1.8em;
+
+  &__button {
+    border: 0;
+    border-radius: 0;
+    padding: 0.5em 0.1em;
+    border-bottom: 3px solid transparent;
+    font-size: 0.82em;
+    letter-spacing: 0.1em;
+
+    &:hover { border-color: rgba($kppr-navy, 0.35); background: transparent; }
+
+    &.is-active {
+      background: transparent;
+      color: $kppr-navy;
+      border-color: $kppr-gold;
+    }
+  }
+}
+
+.blog-index.blog-index--list {
+  display: block;
+  max-width: 1000px;
+  margin-top: 2rem;
+
+  .blog-card {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 1.8rem;
+    align-items: start;
+    background: none;
+    border: 0;
+    border-top: 1px solid rgba($kppr-navy, 0.15);
+    border-radius: 0;
+    overflow: visible;
+    padding: 1.8rem 0;
+
+    &[hidden] { display: none; }
+
+    &:hover {
+      transform: none;
+      box-shadow: none;
+      .blog-card__title { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.18em; }
+    }
+  }
+
+  .blog-card__image-wrap {
+    border-radius: $border-radius;
+    background: none;
+  }
+
+  .blog-card__body { padding: 0; }
+
+  .blog-card__kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55em;
+    font-family: 'Glacial Indifference', sans-serif;
+    font-weight: 700;
+    font-size: 0.72em;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: $kppr-navy;
+    margin: 0 0 0.5em;
+
+    /* Colored tick as the category marker; text stays navy for contrast. */
+    &::before {
+      content: "";
+      width: 1.6em;
+      height: 4px;
+      background: $kppr-gold;
+    }
+
+    &--pr-comms::before { background: $kppr-blue-deep; }
+  }
+
+  .blog-card__title {
+    font-size: 1.6em;
+    margin: 0 0 0.35em;
+  }
+
+  .blog-card__desc {
+    font-size: 0.95em;
+    margin: 0 0 0.8em;
+  }
+
+  .blog-card__meta { margin: 0; font-size: 0.7em; }
+
+  .blog-card__link { display: none; }
+
+  /* Featured lead: the newest post, wide, cover left and story right. */
+  .blog-card.is-lead {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.4rem;
+    align-items: center;
+    border-top: 0;
+    padding: 0.4rem 0 2.6rem;
+
+    .blog-card__title { font-size: 1.95em; line-height: 1.2; }
+    .blog-card__desc { font-size: 1.05em; }
+    .blog-card__link {
+      display: inline-block;
+      margin-top: 1.2em;
+    }
+  }
+
+  @media screen and (max-width: $sm-break) {
+    padding: 0 16px 3rem;
+
+    .blog-card {
+      grid-template-columns: 110px 1fr;
+      gap: 1rem;
+      padding: 1.3rem 0;
+    }
+
+    .blog-card__title { font-size: 1.2em; }
+    .blog-card__desc { display: none; }
+
+    .blog-card.is-lead {
+      grid-template-columns: 1fr;
+      gap: 1.1rem;
+      padding-bottom: 1.8rem;
+
+      .blog-card__title { font-size: 1.7em; }
+      .blog-card__desc { display: block; font-size: 0.95em; }
+    }
+  }
+}

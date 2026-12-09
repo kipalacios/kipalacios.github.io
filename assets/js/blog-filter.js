@@ -16,6 +16,8 @@
     cards.forEach(function (card) {
       var match = filter === 'all' || card.getAttribute('data-category') === filter;
       card.hidden = !match;
+      // The first post still showing becomes the wide featured lead.
+      card.classList.toggle('is-lead', match && shown === 0);
       if (match) shown++;
     });
     buttons.forEach(function (b) {

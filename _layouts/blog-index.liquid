@@ -2,7 +2,8 @@
 layout: default
 ---
 {% comment %}
-The Blog page: newest posts first, as a card grid. The filter buttons come
+The Blog page, laid out like a news opinion page: the newest post as a wide
+featured lead, then older posts as horizontal rows, newest first. The filter buttons come
 from `categories_order` in pages/blog.md; blog-filter.js shows/hides cards by
 each post's `category`. Without JS every card simply stays visible.
 {% endcomment %}
@@ -22,9 +23,9 @@ each post's `category`. Without JS every card simply stays visible.
     {% endfor %}
 </div>
 
-<div class="blog-index" data-blog-grid>
+<div class="blog-index blog-index--list" data-blog-grid>
     {% for post in site.posts %}
-    {% include blog/card.liquid post=post %}
+    {% include blog/card.liquid post=post lead=forloop.first %}
     {% endfor %}
 </div>
 <p class="blog-index__empty" data-blog-empty hidden>No posts in this category yet. Check back soon!</p>
