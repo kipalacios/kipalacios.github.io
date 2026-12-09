@@ -13,7 +13,7 @@ presentation:
   title: The Deck
   note: >
     The eleven slides this campaign was presented from — brand context, the accessibility
-    gap, the product line, the experiential programme, and the advertisement headlines.
+    gap, the product line, the experiential program, and the advertisement headlines.
   canva_url: https://canva.link/lik4x4odwldvtux
   pdf: assets/docs/rare-hair/rare-hair-presentation.pdf
   pdf_label: Download the deck (PDF, 2.8 MB)
@@ -123,7 +123,7 @@ overview:
     Millions of people with visual and mobility disabilities face daily barriers identifying,
     opening, and using standard beauty products. Accessibility research shows tactile markers and
     intuitive packaging significantly increase independence and safety for blind and low-vision
-    users — yet few beauty brands prioritise meaningful accessibility beyond compliance. Inclusive
+    users — yet few beauty brands prioritize meaningful accessibility beyond compliance. Inclusive
     hair care packaging is nearly nonexistent.
   goal: >
     Raise awareness of the accessibility gap in hair care, position Rare Beauty as a pioneer in
@@ -200,9 +200,9 @@ earned:
       - "When a beauty brand like Rare Beauty proposes a hair care line with packaging deliberately designed for blind, low-vision, and mobility-challenged users, it does more than introduce a new product — it sends a message. It says that beauty, self-care, and everyday routines should not be privileges reserved for only some, and that design choices must reflect the lived experiences of an inclusive population."
       - "The reality is stark: globally, more than 1 billion people — about 15–20% of the population — live with some form of disability. In the United States alone, this demographic, along with their friends and families, wields substantial spending power. Yet mainstream consumer products too often ignore the needs of those who don't interact with the world in the \"average\" way. For people with vision loss or limited dexterity, simple tasks like distinguishing a shampoo from a conditioner can become frustrating barriers."
       - "Academic research confirms that inclusive packaging isn't just a nicety. In a study on cosmetic packaging and visually impaired persons, participants reported that accessible packaging made a real difference in their ability to select, use, and dispose of products without assistance. Inclusive design can reduce the stigma many visually impaired people face when they're forced to say \"I need help\" to do something private."
-      - "There's also a compelling business case. Inclusive design doesn't just fulfil an ethical obligation or serve a niche market — it opens up a vast and underserved consumer base, building loyalty among consumers who often feel ignored by mainstream products."
+      - "There's also a compelling business case. Inclusive design doesn't just fulfill an ethical obligation or serve a niche market — it opens up a vast and underserved consumer base, building loyalty among consumers who often feel ignored by mainstream products."
       - "Moreover, inclusive design often benefits all users. This is the essence of what scholars call the curb-cut effect: accommodations created for people with disabilities frequently end up helping many others. A tactile-packaged shampoo bottle with an ergonomic pump doesn't only help someone with visual needs; it helps anyone who wants a quick, spill-free routine."
-      - "In a world where beauty standards have too often equated \"normal\" with \"able-bodied,\" Rare Hair would stand as a counter-narrative — signalling that inclusivity isn't about superficial representation but about real, tactile, everyday usability. It would challenge other beauty brands to ask: who are we designing for — only idealised bodies, or all bodies?"
+      - "In a world where beauty standards have too often equated \"normal\" with \"able-bodied,\" Rare Hair would stand as a counter-narrative — signalling that inclusivity isn't about superficial representation but about real, tactile, everyday usability. It would challenge other beauty brands to ask: who are we designing for — only idealized bodies, or all bodies?"
   targets:
     - group: Beauty &amp; Lifestyle
       outlets: "Allure, Teen Vogue, Elle, Harper's Bazaar, Vogue Beauty"
@@ -262,7 +262,7 @@ owned:
     - q: How does Rare Hair reflect Rare Beauty's mission?
       a: "It extends the brand's core mission of inclusivity beyond makeup. Just as Rare Beauty's original cosmetics were designed with easy-to-grip caps for users with dexterity challenges, Rare Hair's tactile and ergonomic design ensures hair care can be navigated by touch alone."
     - q: Why did Rare Beauty create Rare Hair?
-      a: "Founder Selena Gomez and the Rare Beauty team recognised a gap in the hair care market for people with disabilities or vision impairments, and developed the line to meet those needs while maintaining the brand's commitment to innovation and emotional connection."
+      a: "Founder Selena Gomez and the Rare Beauty team recognized a gap in the hair care market for people with disabilities or vision impairments, and developed the line to meet those needs while maintaining the brand's commitment to innovation and emotional connection."
     - q: When and where will it be available?
       a: "The collection launches September 2025 in the United States — with select international rollouts planned for early 2026 — via RareBeauty.com, Sephora, and select retail partners."
   channels:
@@ -280,7 +280,7 @@ owned:
         - Alignment with the Rare Impact Fund's mental health and empowerment mission
     - group: Experiential
       items:
-        - Launch event at the Beverly Hills Hotel with influencers of all abilities trialling tactile bottles
+        - Launch event at the Beverly Hills Hotel with influencers of all abilities trialing tactile bottles
         - Founder speech, press kits, fact sheets, and tactile sample cards
     - group: Retail partnerships
       items:
