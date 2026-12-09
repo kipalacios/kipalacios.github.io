@@ -48,6 +48,32 @@ empty sections. Every block is optional.
   </section>
   {% endif %}
 
+  {% comment %} Earned media (`press:` list of {outlet, headline, translation,
+  date, byline, url}, headed by `press_label` / `press_title` / `press_note`).
+  Cards link out to the original coverage. {% endcomment %}
+  {% if page.press %}
+  <section id="press" class="case-section">
+    <div class="case-section__inner">
+      <p class="case-section__label">{{ page.press_label | default: 'In the News' }}</p>
+      <h2 class="case-section__title">{{ page.press_title | default: 'Press Coverage' }}</h2>
+      {% if page.press_note %}<p class="case-section__lead">{{ page.press_note }}</p>{% endif %}
+      <ul class="press-list">
+        {% for item in page.press %}
+        <li class="press-card">
+          <a class="press-card__link" href="{{ item.url }}" target="_blank" rel="noopener">
+            <span class="press-card__outlet">{{ item.outlet }}</span>
+            <span class="press-card__headline"{% if item.lang %} lang="{{ item.lang }}"{% endif %}>&ldquo;{{ item.headline }}&rdquo;</span>
+            {% if item.translation %}<span class="press-card__translation">{{ item.translation }}</span>{% endif %}
+            <span class="press-card__meta">{{ item.date }}{% if item.byline %} &middot; {{ item.byline }}{% endif %}</span>
+            <span class="press-card__cta">Read the story &rarr;</span>
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+  {% endif %}
+
   {% comment %} Same flip-through-plus-download pattern as the research decks: the pages lead, ten seconds of flipping gives the gist before the detail below. {% endcomment %}
   {% if page.presentation %}
   <section id="deck" class="case-section">

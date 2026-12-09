@@ -23,6 +23,22 @@ video:
   label: "Related Work"
   title: "Protest + Promise, Episode 34"
   note: "Members of the Youth Council look back on its first year, in the LA CityView 35 episode I co-wrote."
+press_label: "In the News"
+press_title: "Youth Council Recruitment in the News"
+press_note: "For the 2023 recruitment, I worked with Telemundo 52 and NBC Los Angeles, connecting with reporter Sandra O'Neill for the story."
+press:
+  - outlet: "NBC Los Angeles"
+    headline: "LA City Youth Council is looking for new young leaders"
+    date: "June 29, 2023"
+    byline: "Sandra O'Neill"
+    url: https://www.nbclosangeles.com/news/local/la-city-youth-council/3179667/
+  - outlet: "Telemundo 52"
+    headline: "Concejo Juvenil de Los Ángeles busca nuevos integrantes"
+    lang: es
+    translation: "Los Angeles Youth Council looks for new members"
+    date: "June 29, 2023"
+    byline: "Sandra O'Neill"
+    url: https://www.telemundo52.com/educacion/los-angeles-youth-council-inscripciones/2443698/
 creative_groups:
   - title: Recruitment Graphics
     carousel: true

@@ -1,0 +1,44 @@
+---
+layout: default
+---
+{% comment %}
+PR Writing (/pr-writing/): one place for the writing an agency asks for:
+releases, op-eds, media lists and real earned coverage. Each sample lives on
+its campaign page; these cards give the kind, headline and opening line, then
+link to the full piece and any download. Groups come from page.groups.
+{% endcomment %}
+<div class="call-out call-out_solid">
+    <h1 class="call-out_title">{{ page.title }}</h1>
+</div>
+
+<section class="work-hub writing-hub">
+  {% if page.intro %}<p class="work-hub__intro">{{ page.intro }}</p>{% endif %}
+
+  {% for g in page.groups %}
+  <div class="writing-hub__group">
+    <h2 class="writing-hub__group-title">{{ g.title }}</h2>
+    {% if g.note %}<p class="writing-hub__group-note">{{ g.note }}</p>{% endif %}
+    <div class="writing-hub__grid">
+      {% for s in g.samples %}
+      <article class="writing-card">
+        <p class="writing-card__kind">{% if s.icon %}<i class="fas {{ s.icon }}" aria-hidden="true"></i> {% endif %}{{ s.kind }}</p>
+        <h3 class="writing-card__headline">{{ s.headline }}</h3>
+        {% if s.meta %}<p class="writing-card__meta">{{ s.meta }}</p>{% endif %}
+        {% if s.excerpt %}<p class="writing-card__excerpt">{{ s.excerpt }}</p>{% endif %}
+        <div class="writing-card__actions">
+          <a class="writing-card__link" href="{% if s.url contains '://' %}{{ s.url }}{% else %}{{ s.url | relative_url }}{% endif %}"{% if s.url contains '://' %} target="_blank" rel="noopener"{% endif %}>{{ s.cta | default: 'Read it' }} &rarr;</a>
+          {% if s.doc %}<a class="writing-card__download" href="{{ s.doc | relative_url }}" download><i class="fas fa-download" aria-hidden="true"></i> {{ s.doc_label | default: 'Download' }}</a>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+
+  {% if page.disclaimer %}<p class="writing-hub__disclaimer">{{ page.disclaimer }}</p>{% endif %}
+
+  <div class="work-hub__footer">
+    <p>Want to see more writing?</p>
+    <a class="button" href="{{ '/contact/' | relative_url }}">Get in Touch</a>
+  </div>
+</section>

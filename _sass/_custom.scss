@@ -6355,3 +6355,313 @@ a.button.home-intro__cta--outline {
     object-fit: contain;
   }
 }
+
+/* "In the News" earned-media cards (campaign-single `press:`). */
+.press-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.6rem auto 0;
+  max-width: 880px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.2rem;
+  text-align: left;
+}
+.press-card {
+  margin: 0;
+
+  &__link {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45em;
+    height: 100%;
+    padding: 1.3em 1.4em;
+    background: #fff;
+    border: 1px solid rgba($kppr-navy, 0.12);
+    border-top: 4px solid var(--campaign-accent, #{$kppr-gold});
+    border-radius: 10px;
+    color: $kppr-navy;
+    text-decoration: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+    &:hover, &:focus-visible {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba($kppr-navy, 0.12);
+      text-decoration: none;
+    }
+  }
+  &__outlet {
+    font-family: 'Glacial Indifference', sans-serif;
+    font-weight: 700;
+    font-size: 0.74em;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  &__headline {
+    font-size: 1.12em;
+    font-weight: 700;
+    line-height: 1.35;
+  }
+  &__translation { font-style: italic; font-size: 0.92em; opacity: 0.85; }
+  &__meta { font-size: 0.85em; color: var(--meta); }
+  &__cta {
+    margin-top: auto;
+    padding-top: 0.4em;
+    font-weight: 700;
+    font-size: 0.9em;
+  }
+}
+
+/* PR Writing hub (_layouts/writing-hub.liquid). */
+.writing-hub {
+  &__group { max-width: 1100px; margin: 2.6rem auto 0; text-align: left; }
+  &__group-title {
+    font-family: 'Palmer Lake Print', cursive;
+    font-weight: 400;
+    font-size: clamp(1.6em, 3.4vw, 2.1em);
+    color: $kppr-navy;
+    text-align: center;
+    margin: 0 0 0.3em;
+  }
+  &__group-note { text-align: center; color: var(--meta); margin: 0 0 1.2em; }
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.3rem;
+  }
+  &__disclaimer {
+    max-width: 760px;
+    margin: 2.4rem auto 0;
+    font-size: 0.85em;
+    font-style: italic;
+    color: var(--meta);
+    text-align: center;
+  }
+}
+.writing-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  padding: 1.4em 1.5em;
+  background: #fff;
+  border: 1px solid rgba($kppr-navy, 0.12);
+  border-top: 4px solid $kppr-gold;
+  border-radius: 10px;
+  color: $kppr-navy;
+
+  &__kind {
+    margin: 0;
+    font-family: 'Glacial Indifference', sans-serif;
+    font-weight: 700;
+    font-size: 0.74em;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    i { margin-right: 0.35em; }
+  }
+  &__headline { margin: 0; font-size: 1.12em; line-height: 1.35; color: $kppr-navy; }
+  &__meta { margin: 0; font-size: 0.85em; color: var(--meta); }
+  &__excerpt { margin: 0.2em 0 0; font-size: 0.95em; line-height: 1.55; }
+  &__actions {
+    margin-top: auto;
+    padding-top: 0.6em;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6em 1.2em;
+    font-weight: 700;
+    font-size: 0.9em;
+  }
+  &__download { font-weight: 400; }
+}
+
+/* Media monitoring report (pages/media-monitoring.html). Sentiment colors:
+   positive = deep blue, negative = burnt orange (a CVD-safe blue/orange pair),
+   neutral = gray. Every value is printed on the mark, so color is never the
+   only cue. */
+$mm-pos: $kppr-blue-deep;
+$mm-neg: #A85A12;
+$mm-neu: #A9B4BE;
+
+/* The theme floats every <article> left at full width; undo that here. */
+article.mm-report { float: none; border-bottom: 0; margin: 0 auto; }
+
+.mm-report {
+  max-width: 960px;
+  padding: 2rem 1.5rem 3rem;
+  color: $kppr-navy;
+
+  &__header {
+    text-align: center;
+    padding-bottom: 1.6rem;
+    border-bottom: 1px solid rgba($kppr-navy, 0.12);
+  }
+  &__eyebrow, .mm-section__kicker, .mm-card__label {
+    font-family: 'Glacial Indifference', sans-serif;
+    font-weight: 700;
+    font-size: 0.74em;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin: 0 0 0.5em;
+  }
+  &__title {
+    font-size: clamp(1.4em, 3vw, 1.9em);
+    line-height: 1.3;
+    margin: 0 auto 1em;
+    max-width: 720px;
+    color: $kppr-navy;
+  }
+  &__meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6em 2em;
+    margin: 0;
+    font-size: 0.88em;
+    div { display: flex; gap: 0.4em; }
+    dt { font-weight: 700; }
+    dd { margin: 0; }
+  }
+}
+
+.mm-section {
+  padding: 2.2rem 0;
+  border-bottom: 1px solid rgba($kppr-navy, 0.12);
+  &:last-child { border-bottom: 0; }
+
+  &__title {
+    font-family: 'Palmer Lake Print', cursive;
+    font-weight: 400;
+    font-size: clamp(1.6em, 3.4vw, 2.1em);
+    color: $kppr-navy;
+    margin: 0 0 0.6em;
+  }
+  &__more { margin: 1.2em 0 0; font-weight: 700; }
+}
+
+.mm-summary {
+  margin: 0;
+  padding-left: 1.2em;
+  li { margin: 0 0 0.6em; line-height: 1.6; }
+}
+
+.mm-table-wrap { overflow-x: auto; }
+.mm-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92em;
+  th, td { text-align: left; padding: 0.7em 0.9em; border-bottom: 1px solid rgba($kppr-navy, 0.1); vertical-align: top; }
+  thead th { background: $kppr-yellow-pale; font-weight: 700; }
+  tbody th { font-weight: 700; white-space: nowrap; }
+}
+
+.mm-chart {
+  margin: 0 0 1.8rem;
+  padding: 1.4em 1.5em;
+  background: #fff;
+  border: 1px solid rgba($kppr-navy, 0.12);
+  border-radius: 10px;
+
+  &__title {
+    font-weight: 700;
+    margin: 0 0 0.8em;
+    span { font-weight: 400; color: var(--meta); font-size: 0.9em; }
+  }
+  &__note { margin: 0.9em 0 0; font-size: 0.82em; color: var(--meta); }
+}
+
+.mm-legend {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em 1.2em;
+  padding: 0;
+  margin: 0 0 0.8em;
+  font-size: 0.85em;
+  li { display: flex; align-items: center; gap: 0.4em; }
+}
+.mm-swatch {
+  width: 12px; height: 12px; border-radius: 3px; display: inline-block;
+  &--pos { background: $mm-pos; }
+  &--neg { background: $mm-neg; }
+  &--neu { background: $mm-neu; }
+}
+
+/* Tooltip shared by every hoverable mark. */
+[data-tip] { position: relative; outline: none; }
+[data-tip]:hover::after, [data-tip]:focus-visible::after {
+  content: attr(data-tip);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  padding: 0.35em 0.7em;
+  background: $kppr-navy;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: 6px;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.mm-stack {
+  display: flex;
+  gap: 2px;
+  height: 44px;
+
+  &__seg {
+    display: flex;
+    align-items: center;
+    padding: 0 0.7em;
+    color: #fff;
+    font-size: 0.88em;
+    white-space: nowrap;
+    &:first-child { border-radius: 6px 0 0 6px; }
+    &:last-child { border-radius: 0 6px 6px 0; }
+    &--pos { background: $mm-pos; }
+    &--neg { background: $mm-neg; }
+    &--neu { background: $mm-neu; color: $kppr-navy; }
+    &:hover, &:focus-visible { filter: brightness(1.08); }
+  }
+}
+
+.mm-bars { display: flex; flex-direction: column; gap: 0.55em; }
+.mm-bar {
+  display: grid;
+  grid-template-columns: 5.5em 1fr 4em;
+  align-items: center;
+  gap: 0.8em;
+  font-size: 0.9em;
+
+  &__track { height: 18px; }
+  &__fill {
+    display: block;
+    height: 100%;
+    min-width: 3px;
+    background: $mm-pos;
+    border-radius: 0 4px 4px 0;
+    &:hover, &:focus-visible { filter: brightness(1.12); }
+  }
+  &__val { text-align: right; font-variant-numeric: tabular-nums; }
+}
+
+.mm-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.2rem;
+}
+.mm-card {
+  padding: 1.2em 1.4em;
+  background: #fff;
+  border: 1px solid rgba($kppr-navy, 0.12);
+  border-radius: 10px;
+  ul { margin: 0; padding-left: 1.1em; }
+  li { margin: 0 0 0.55em; line-height: 1.55; font-size: 0.94em; }
+
+  &--action {
+    background: $kppr-yellow-pale;
+    border-color: transparent;
+    border-left: 4px solid $kppr-yellow;
+  }
+}

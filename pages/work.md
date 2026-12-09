@@ -24,6 +24,19 @@ specialties:
       - Strategic communications
       - Events &amp; outreach
     cta: Explore campaigns
+  - title: PR Writing
+    url: /pr-writing/
+    img: assets/img/portfolio/rare-hair/tactile-guide.jpg
+    img_alt: "Rare Hair press-kit diagram of the tactile packaging system"
+    icon: fa-pen-nib
+    desc: >
+      News releases, op-eds, media lists and earned coverage, including NBC Los Angeles and
+      Telemundo 52 stories for the City of Los Angeles.
+    tags:
+      - News releases
+      - Op-eds
+      - Media relations
+    cta: Read my writing
   - title: Content Creation &amp; UGC
     url: /content-creation/
     img: assets/img/beach-headshot.jpg
