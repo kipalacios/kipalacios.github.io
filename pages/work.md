@@ -64,8 +64,8 @@ highlights:
       I co-wrote the script for this episode, a panel with the Youth Development Department's General
       Manager and Youth Council members on the council's first year.
     url: /portfolio/protest-promise/
-    img: assets/img/portfolio/youth-council/recruitment-2024-cohort3.jpg
-    img_alt: "Youth Council 3 recruitment flyer: five smiling council members in Youth Council shirts under the headline Applications Now Open"
+    img: assets/img/portfolio/protest-promise/thumbnail.jpg
+    img_alt: "Protest + Promise title card over a dim video panel, with the LA CityView 35 logo"
     img_fit: contain
     cta: Watch the episode
 # One card per specialty. Order here is the order on the page.
