@@ -6794,3 +6794,7 @@ article.mm-report { float: none; border-bottom: 0; margin: 0 auto; }
     &.is-active { background: $kppr-navy; width: 24px; border-radius: 5px; }
   }
 }
+
+/* Home Featured Work: the carousel replaces the three-card strip. */
+.featured-work .work-highlights { max-width: 1040px; text-align: left; }
+.featured-work__more { margin: 1.8rem 0 0; text-align: center; }

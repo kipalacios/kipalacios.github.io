@@ -1,0 +1,60 @@
+{% comment %}
+Highlights carousel: one project per slide, image beside its copy.
+Used on the Work page and the home page's Featured Work, both fed from the
+`highlights:` list in pages/work.md so the slides stay in one place.
+  items   — list of {title, kind, desc, url, img, img_alt, img_fit, cta}
+  heading — tag for each slide title (default h2; h3 under a section heading)
+Driven by assets/js/project-carousel.js; hidden slides are inert.
+{% endcomment %}
+{% assign items = include.items %}
+{% assign hl_tag = include.heading | default: 'h2' %}
+{% if items and items.size > 0 %}
+  <div class="work-highlights" data-carousel aria-roledescription="carousel" aria-label="Highlighted work">
+    <div class="work-highlights__viewport">
+      <div class="work-highlights__track" data-carousel-track>
+        {% for h in items %}
+        <div class="work-highlights__slide{% if forloop.first %} is-active{% endif %}" data-carousel-slide{% unless forloop.first %} inert{% endunless %}
+             aria-hidden="{% if forloop.first %}false{% else %}true{% endif %}"
+             aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ forloop.length }}: {{ h.title | strip_html }}">
+          <div class="work-highlights__media{% if h.img_fit == 'contain' %} work-highlights__media--contain{% endif %}">
+            <img src="{% if h.img contains '://' %}{{ h.img }}{% else %}{{ h.img | relative_url }}{% endif %}" alt="{{ h.img_alt | default: h.title | strip_html }}"
+                 loading="{% if forloop.first %}eager{% else %}lazy{% endif %}" decoding="async">
+          </div>
+          <div class="work-highlights__body">
+            <p class="work-highlights__kind">{{ h.kind }}</p>
+            <{{ hl_tag }} class="work-highlights__title">{{ h.title }}</{{ hl_tag }}>
+            <p class="work-highlights__desc">{{ h.desc }}</p>
+            <a class="button work-highlights__cta" href="{{ h.url | relative_url }}">{{ h.cta | default: 'View project' }} &rarr;</a>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="work-highlights__controls">
+      <button type="button" class="work-highlights__arrow" data-carousel-prev aria-label="Previous highlight">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 7 12l8 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="work-highlights__dots" role="tablist" aria-label="Choose a highlight">
+        {% for h in items %}
+        <button type="button" class="work-highlights__dot{% if forloop.first %} is-active{% endif %}" data-carousel-dot
+                role="tab" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" aria-label="{{ h.title | strip_html }}"></button>
+        {% endfor %}
+      </div>
+      <button type="button" class="work-highlights__arrow" data-carousel-next aria-label="Next highlight">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 8 7-8 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+  {% unless creative_carousel_js %}
+  {% assign creative_carousel_js = true %}
+  <script defer src="{{ '/assets/js/project-carousel.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  {% endunless %}
+  <script>
+    // Hidden slides are inert, so Tab never lands on a link you can't see.
+    document.addEventListener('carousel:change', function (e) {
+      var c = e.detail.carousel;
+      if (!c.classList.contains('work-highlights')) return;
+      c.querySelectorAll('[data-carousel-slide]').forEach(function (s) { s.inert = s !== e.detail.slide; });
+    });
+  </script>
+{% endif %}
