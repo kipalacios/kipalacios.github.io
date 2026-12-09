@@ -43,7 +43,7 @@ at_a_glance:
 presentation:
   title: The Deck
   pdf: assets/docs/research/disney-deepfakes/disney-deepfakes-presentation.pdf
-  pdf_label: Download the deck (PDF, 5.5 MB)
+  pdf_label: Download the deck (PDF, 1.6 MB)
   slides:
     - img: assets/img/research/disney-deepfakes/deck/slide-01.jpg
       title: "Magic or Manipulation? AI, deepfakes and the new age of Disney"

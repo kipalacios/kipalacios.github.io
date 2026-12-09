@@ -4,19 +4,19 @@
 	<div class="branding">
         {% if site.avatar %}
 		<a aria-label="{{ site.title }}" href="{{ '/' | relative_url }}">
-			<img alt="{{ site.title }}" class="avatar" src="{{ site.avatar | relative_url }}" loading="lazy"/>
+			<img alt="{{ site.title }}" class="avatar" src="{{ site.navbar_logo | default: site.avatar | relative_url }}" loading="lazy"/>
 		</a>
         {% endif %}
 	</div>
 
     <!-- Toggle menu -->
     <nav class="clear">
-    <a aria-label="pull" id="pull" class="toggle" href="#">
+    <a aria-label="Menu" aria-controls="site-nav" aria-expanded="false" id="pull" class="toggle" href="#">
     <i class="fas fa-bars fa-lg"></i>
     </a>
 
     <!-- Menu -->
-    <ul class="hide">
+    <ul id="site-nav" class="hide">
         {% assign name_page = "" %}
         {% assign rendered_nav_groups = "" %}
         {% assign emptyArray = '' | split: '' %}

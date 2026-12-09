@@ -85,7 +85,23 @@
     {% unless page.layout == post %}
     <meta property="og:type" content="website" />
     {% endunless %}
-    {% seo %}
+    {% comment %}
+    Per-page search/share description. jekyll-seo-tag only knows
+    page.description, so every page without one fell back to the same
+    sitewide line. Reuse the page's own copy instead (description, then
+    summary / subtitle / intro / creator tagline, then its body text) and
+    swap it into the tag output wherever the sitewide line landed (meta,
+    og:description, JSON-LD).
+    {% endcomment %}
+    {% assign kp_desc = page.description %}
+    {% unless kp_desc %}
+      {% assign kp_desc = page.summary | default: page.subtitle | default: page.intro | default: page.creator_bio.tagline | default: page.content %}
+      {% assign kp_desc = kp_desc | join: ' ' | replace: '</p>', ' </p>' | strip_html | normalize_whitespace | strip | truncatewords: 26 %}
+    {% endunless %}
+    {% assign kp_len = kp_desc | size %}
+    {% if kp_len < 3 %}{% assign kp_desc = nil %}{% endif %}
+    {% capture kp_seo %}{% seo %}{% endcapture %}
+    {% if page.description or kp_desc == nil or page.url == '/' %}{{ kp_seo }}{% else %}{% assign kp_desc_html = kp_desc | escape %}{{ kp_seo | replace: site.description, kp_desc_html }}{% endif %}
 
     <!-- RSS -->
     <link rel="alternate" type="application/atom+xml" title="{{ site.title | default: 'Title' }}" href="{{ 'feed.xml' | absolute_url }}"/>
@@ -93,7 +109,7 @@
 
     <!-- Twitter Cards -->
     <meta name="twitter:title" content="{{ page.title | default: site.title }}">
-    <meta name="twitter:description" content="{{ page.content | default: site.header_text | strip_html | strip_newlines | truncate: 160 }}">
+    <meta name="twitter:description" content="{{ kp_desc | default: site.description | escape }}">
     {% if site.data.social.twitter %}
     <meta name="twitter:creator" content="@{{ site.data.social.twitter }}">
     <meta name="twitter:site" content="@{{ site.data.social.twitter }}">

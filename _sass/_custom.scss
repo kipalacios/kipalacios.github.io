@@ -108,7 +108,9 @@ header.site-header {
 
 /* Avatar: KPPR wordmark logo is wide, not a square icon — let it keep its own aspect ratio */
 .site-header .avatar {
-  height: 2.4em;
+  /* kppr-logo-nav.png is trimmed to the mark itself (the original PNG was
+     ~40% empty margin), so this height is now all logo. */
+  height: 2.1em;
   width: auto;
   max-width: none;
   object-fit: contain;

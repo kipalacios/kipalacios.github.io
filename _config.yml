@@ -5,7 +5,8 @@ url: "https://klarissapalacios.com"
 # THEME-SPECIFIC CONFIGURATION
 title: Klarissa Palacios — Public Relations              # site's title (browser tab, SEO, logo alt text)
 description: "Portfolio of PR and advertising campaigns by Klarissa Palacios." # used by search engines
-avatar: assets/img/kppr-logo.png                         # Empty for no avatar in navbar
+navbar_logo: assets/img/kppr-logo-nav.png               # Navbar mark: trimmed, navy KPPR (readable on the white bar)
+avatar: assets/img/kppr-logo.png                        # Empty for no avatar in navbar
 favicon: assets/favicon.ico                             # Icon displayed in the tab
 
 # Header and footer text

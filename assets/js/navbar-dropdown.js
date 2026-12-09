@@ -1,3 +1,16 @@
+// Phone menu button (#pull): the theme's bundled script toggles .hide on the
+// menu; mirror that into aria-expanded so screen readers hear open/closed.
+;(function () {
+  var pull = document.getElementById('pull');
+  var menu = document.getElementById('site-nav');
+  if (!pull || !menu) return;
+  pull.addEventListener('click', function () {
+    setTimeout(function () {
+      pull.setAttribute('aria-expanded', String(!menu.classList.contains('hide')));
+    }, 0);
+  });
+})();
+
 ;(function () {
   var dropdowns = document.querySelectorAll('.navbar-dropdown');
   if (!dropdowns.length) return;

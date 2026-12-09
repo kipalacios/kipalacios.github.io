@@ -31,13 +31,15 @@ no groups set, page.gallery_path renders as one flat grid instead.
     <div class="photography-page__group">
       <h2 class="photography-page__group-title">{{ g.title }}</h2>
       <div class="kppr-photo-grid">
-        {% include gallery.html gallery_path=g.gallery_path %}
+        {% capture g_alt %}{{ g.title | capitalize }} by Klarissa Palacios{% endcapture %}
+        {% include gallery.html gallery_path=g.gallery_path alt=g_alt %}
       </div>
     </div>
     {% endfor %}
   {% else %}
   <div class="kppr-photo-grid">
-    {% include gallery.html gallery_path=page.gallery_path %}
+    {% capture g_alt %}{{ page.title }} by Klarissa Palacios{% endcapture %}
+    {% include gallery.html gallery_path=page.gallery_path alt=g_alt %}
   </div>
   {% endif %}
 </section>

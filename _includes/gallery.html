@@ -26,11 +26,14 @@ is a justified-rows layout (_sass/_custom.scss): every photo in a row shares
 one height and the row fills the full width, so edges stay flush. Each photo
 gets its aspect ratio as --ar once loaded (portrait 2:3 until then).
 {% endcomment %}
+{% assign alt_label = include.alt | default: 'Photo' %}
+{% assign photo_n = 0 %}
 <div class="kppr-masonry">
 {% for image in site.static_files %}
   {% if image.path contains include.gallery_path %}
     {% unless image.path contains '.md' %}
-        <img src="{{ image.path | relative_url }}" alt="" class="grid-item" loading="lazy" style="padding: 0;">
+        {% assign photo_n = photo_n | plus: 1 %}
+        <img src="{{ image.path | relative_url }}" alt="{{ alt_label | escape }}, photo {{ photo_n }} of {{ image_count }}" class="grid-item" loading="lazy" style="padding: 0;">
     {% endunless %}
   {% endif %}
 {% endfor %}

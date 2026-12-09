@@ -16,7 +16,7 @@ presentation:
     gap, the product line, the experiential programme, and the advertisement headlines.
   canva_url: https://canva.link/lik4x4odwldvtux
   pdf: assets/docs/rare-hair/rare-hair-presentation.pdf
-  pdf_label: Download the deck (PDF, 14 MB)
+  pdf_label: Download the deck (PDF, 2.8 MB)
   # Rasterised from the source PDF at 1600px wide. Titles carry the caption and
   # the alt text, so they describe what's on the slide rather than numbering it.
   slides:
