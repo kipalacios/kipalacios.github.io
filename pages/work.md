@@ -17,8 +17,8 @@ highlights:
       Recruitment graphics for the Olivia E. Mitchell LA City Youth Council, and media outreach that
       landed stories on NBC Los Angeles and Telemundo 52.
     url: /portfolio/youth-council/
-    img: assets/img/portfolio/youth-council/recruitment-2025-en.jpg
-    img_alt: "Olivia E. Mitchell Youth Council 2025 recruitment flyer"
+    img: assets/img/portfolio/youth-council/recruitment-2024-cohort3.jpg
+    img_alt: "Youth Council 3 recruitment flyer: five smiling council members in Youth Council shirts under the headline Applications Now Open"
     img_fit: contain
     cta: See the campaign
   - kind: Concept Campaign &middot; PESO
@@ -64,8 +64,9 @@ highlights:
       I co-wrote the script for this episode, a panel with the Youth Development Department's General
       Manager and Youth Council members on the council's first year.
     url: /portfolio/protest-promise/
-    img: https://i.ytimg.com/vi/tDXPo8oY83Y/maxresdefault.jpg
-    img_alt: "Protest + Promise, Episode 34, on LA CityView 35"
+    img: assets/img/portfolio/youth-council/recruitment-2024-cohort3.jpg
+    img_alt: "Youth Council 3 recruitment flyer: five smiling council members in Youth Council shirts under the headline Applications Now Open"
+    img_fit: contain
     cta: Watch the episode
 # One card per specialty. Order here is the order on the page.
 specialties:

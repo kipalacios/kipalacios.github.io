@@ -60,7 +60,7 @@ groups:
         excerpt: "Volume, sentiment, emotion and conversation drivers for two cultural moments, with recommended actions for each."
         url: /media-monitoring/
         cta: Read the report
-  - title: Media Lists &amp; Supporting Copy
+  - title: Blog Posts, Media Lists &amp; Supporting Copy
     samples:
       - kind: Media Target List
         icon: fa-list-ul
@@ -79,6 +79,13 @@ groups:
         doc_label: DOCX
       - kind: Blog Post
         icon: fa-blog
+        headline: "A Day in the Life with Daily 30 Glow"
+        meta: "Sun Bum &middot; Concept campaign, written in the product's voice"
+        excerpt: "Hey sunshine! It's me, Sun Bum Daily 30 Glow, your favorite bottle of protection and glow!"
+        url: /portfolio/sun-bum-glow/#story
+        cta: Read the post
+      - kind: Blog Post
+        icon: fa-blog
         headline: "5 Things You Didn't Know You Could Do With AI — For Free, Right Here in LA"
         meta: "Open Mind &middot; Concept campaign"
         excerpt: "From murals in the Arts District to film sets in Hollywood and Burbank, living in Los Angeles means you're surrounded by creativity."
@@ -87,7 +94,7 @@ groups:
         doc: assets/docs/open-mind/open-mind-blog-post.pdf
         doc_label: PDF
 disclaimer: >
-  Rare Hair and Open Mind are concept campaigns created for graduate coursework. Quotations
+  Rare Hair, Open Mind and Sun Bum Daily 30 Glow are concept campaigns created for graduate coursework. Quotations
   attributed to company executives were written by me to demonstrate release and op-ed craft;
   they are illustrative, not real statements.
 ---

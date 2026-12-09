@@ -2,8 +2,8 @@
 layout: campaign-single
 title: "Olivia E. Mitchell LA City Youth Council"
 permalink: /portfolio/youth-council/
-img: assets/img/portfolio/youth-council/recruitment-2025-en.jpg
-img_alt: "Olivia E. Mitchell Youth Council 2025 recruitment flyer: applications now open"
+img: assets/img/portfolio/youth-council/recruitment-2024-cohort3.jpg
+img_alt: "Youth Council 3 recruitment flyer: five smiling council members in Youth Council shirts under the headline Applications Now Open"
 concept: false
 client: "City of Los Angeles &mdash; Youth Development Department &amp; EmpowerLA"
 course: "Olivia E. Mitchell LA City Youth Council"
@@ -43,14 +43,6 @@ creative_groups:
   - title: Recruitment Graphics
     carousel: true
     items:
-      - image: assets/img/portfolio/youth-council/recruitment-2024.jpg
-        label: "2024 recruitment flyer"
-        note: "Youth Council 3, applications open May 17"
-        alt: "Olivia E. Mitchell Youth Council 3 recruitment flyer: four council members hold City certificates under the headline, with Applications Open May 17th, a scan-to-apply QR code, and a call for Angelenos ages 16 to 25 interested in policy and civic engagement"
-      - image: assets/img/portfolio/youth-council/recruitment-2024-dates.jpg
-        label: "2024 recruitment graphic &middot; Key dates"
-        note: "Applications open May 17, close June 30 &middot; <a href=\"https://www.instagram.com/p/C7E58WWpqL0/\" target=\"_blank\" rel=\"noopener\">See it on Instagram</a>"
-        alt: "Olivia E. Mitchell Youth Council recruitment graphic: applications open May 17 and close June 30, with a scan-to-apply QR code, a list of benefits including a monthly stipend, and a call for Angelenos ages 16 to 25"
       - image: assets/img/portfolio/youth-council/recruitment-2024-cohort3.jpg
         label: "2024 recruitment graphic &middot; Youth Council 3"
         note: "Applications now open, apply by June 30 &middot; <a href=\"https://www.instagram.com/p/C7rd2HfvgDV/\" target=\"_blank\" rel=\"noopener\">See it on Instagram</a>"
@@ -59,6 +51,14 @@ creative_groups:
         label: "2025 recruitment flyer"
         note: "Applications now open, for Angelenos ages 16&ndash;25"
         alt: "Olivia E. Mitchell Youth Council recruitment flyer: applications now open, over a photo of council members holding certificates on the City Hall steps, listing benefits like engaging with City officials and a monthly stipend"
+      - image: assets/img/portfolio/youth-council/recruitment-2024.jpg
+        label: "2024 recruitment flyer"
+        note: "Youth Council 3, applications open May 17"
+        alt: "Olivia E. Mitchell Youth Council 3 recruitment flyer: four council members hold City certificates under the headline, with Applications Open May 17th, a scan-to-apply QR code, and a call for Angelenos ages 16 to 25 interested in policy and civic engagement"
+      - image: assets/img/portfolio/youth-council/recruitment-2024-dates.jpg
+        label: "2024 recruitment graphic &middot; Key dates"
+        note: "Applications open May 17, close June 30 &middot; <a href=\"https://www.instagram.com/p/C7E58WWpqL0/\" target=\"_blank\" rel=\"noopener\">See it on Instagram</a>"
+        alt: "Olivia E. Mitchell Youth Council recruitment graphic: applications open May 17 and close June 30, with a scan-to-apply QR code, a list of benefits including a monthly stipend, and a call for Angelenos ages 16 to 25"
 instagram_label: "On Instagram"
 instagram_title: "EmpowerLA Youth Conference at City Hall"
 instagram_note: "The second Youth Council cohort learned how Neighborhood Councils shape local government at EmpowerLA's Youth Conference."

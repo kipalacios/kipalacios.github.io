@@ -2,9 +2,10 @@
 layout: campaign-single
 title: "Protest + Promise — Episode 34"
 permalink: /portfolio/protest-promise/
-# Card image: YouTube's own thumbnail for the episode (linked, not copied).
-img: https://i.ytimg.com/vi/tDXPo8oY83Y/maxresdefault.jpg
-img_alt: "Protest + Promise, Episode 34, on LA CityView 35"
+# Card image: the Youth Council 3 recruitment flyer, so every Youth
+# Council project shares one cover across the site.
+img: assets/img/portfolio/youth-council/recruitment-2024-cohort3.jpg
+img_alt: "Youth Council 3 recruitment flyer: five smiling council members in Youth Council shirts under the headline Applications Now Open"
 concept: false
 client: "City of Los Angeles &mdash; Youth Development Department"
 course: "Protest + Promise, LA CityView 35"
