@@ -6316,12 +6316,28 @@ a.button.home-intro__cta--outline {
 
   &__grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 2rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.6rem;
 
-    @media screen and (max-width: 720px) {
+    @media screen and (max-width: 960px) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    @media screen and (max-width: 600px) {
       grid-template-columns: 1fr;
     }
+
+    /* Three across: shorter images and tighter copy so a row reads as a gallery. */
+    .portfolio-index__image-wrap { aspect-ratio: 4 / 3; height: auto; }
+    .portfolio-index__desc { font-size: 0.92em; }
+  }
+
+  &__section-title {
+    font-family: 'Palmer Lake Print', cursive;
+    font-weight: 400;
+    font-size: clamp(1.6em, 3.4vw, 2.1em);
+    color: $kppr-navy;
+    text-align: center;
+    margin: 3rem 0 1.4rem;
   }
 
   &__footer {
@@ -6665,5 +6681,116 @@ article.mm-report { float: none; border-bottom: 0; margin: 0 auto; }
     background: $kppr-yellow-pale;
     border-color: transparent;
     border-left: 4px solid $kppr-yellow;
+  }
+}
+
+/* Work page highlights carousel (_layouts/work-hub.liquid, page.highlights). */
+.work-highlights {
+  margin: 0 auto;
+
+  &__viewport {
+    overflow: hidden;
+    border-radius: 14px;
+    border: 1px solid rgba($kppr-navy, 0.12);
+    background: #fff;
+  }
+  &__track {
+    display: flex;
+    transition: transform 0.45s ease;
+    @media (prefers-reduced-motion: reduce) { transition: none; }
+  }
+  &__slide {
+    flex: 0 0 100%;
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    min-height: 380px;
+
+    @media screen and (max-width: 720px) {
+      grid-template-columns: 1fr;
+      min-height: 0;
+    }
+  }
+  &__media {
+    background: $kppr-yellow-pale;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 260px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      max-height: 440px;
+      object-fit: cover;
+      display: block;
+      padding: 0;
+    }
+    &--contain img { object-fit: contain; padding: 1.2rem; }
+
+    @media screen and (max-width: 720px) {
+      min-height: 0;
+      height: 240px;
+      img { max-height: 240px; }
+    }
+  }
+  &__body {
+    @media screen and (max-width: 720px) { padding: 1.4rem 1.3rem 1.6rem; }
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2rem 2.2rem;
+    text-align: left;
+    color: $kppr-navy;
+  }
+  &__kind {
+    margin: 0 0 0.6em;
+    font-family: 'Glacial Indifference', sans-serif;
+    font-weight: 700;
+    font-size: 0.74em;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  &__title {
+    font-family: 'Palmer Lake Print', cursive;
+    font-weight: 400;
+    font-size: clamp(1.7em, 3.2vw, 2.3em);
+    line-height: 1.15;
+    margin: 0 0 0.5em;
+    color: $kppr-navy;
+  }
+  &__desc { margin: 0 0 1.4em; line-height: 1.65; }
+  &__cta { align-self: flex-start; }
+
+  &__controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  &__arrow {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid rgba($kppr-navy, 0.25);
+    background: #fff;
+    color: $kppr-navy;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    svg { width: 18px; height: 18px; }
+    &:hover, &:focus-visible { background: $kppr-yellow; }
+  }
+  &__dots { display: flex; gap: 0.5rem; }
+  &__dot {
+    width: 10px;
+    height: 10px;
+    padding: 0;
+    border-radius: 50%;
+    border: 0;
+    background: rgba($kppr-navy, 0.25);
+    cursor: pointer;
+    &.is-active { background: $kppr-navy; width: 24px; border-radius: 5px; }
   }
 }
