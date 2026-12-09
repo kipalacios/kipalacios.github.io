@@ -14,6 +14,14 @@ course_label: "Program"
 date_label: "2025&ndash;2026"
 role: "City Pathways Tier II Intern &mdash; Co-Editor &amp; Writer"
 industry: ["Public Sector", "Government Communications"]
+at_a_glance_label: In the Report
+at_a_glance:
+  - stat: "12"
+    label: "pages, co-written and edited for City leadership"
+  - stat: "2,244"
+    label: "youth placed across 16 programs"
+  - stat: "$9.4M"
+    label: "in wages and stipends"
 summary: >
   A 12-page year-in-review report for Youth Service Corps Los Angeles (YSC-LA), the Mayor's Office
   of Economic Opportunity's citywide paid-internship program for young Angelenos. Co-written and

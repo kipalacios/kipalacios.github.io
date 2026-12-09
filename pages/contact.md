@@ -15,6 +15,9 @@ paths:
       - label: LinkedIn
         url: https://www.linkedin.com/in/klarissa-palacios/
         icon: fab fa-linkedin
+      - label: Download Resume
+        url: /assets/docs/resume/klarissa-palacios-resume.pdf
+        icon: fas fa-file-pdf
   - title: Brand Collaborations
     blurb: UGC, sponsored content, and creator partnerships.
     email: collabs@klarissapalacios.com

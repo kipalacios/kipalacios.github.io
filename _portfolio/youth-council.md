@@ -11,6 +11,16 @@ course_label: "Program"
 date_label: "2023&ndash;2025"
 role: "Recruitment Graphics &amp; Cohort Programming"
 industry: ["Public Sector", "Civic Engagement &amp; Youth Leadership"]
+at_a_glance_label: Results
+at_a_glance:
+  - stat: "300+"
+    label: "applicants a year from the recruitment campaigns I designed"
+  - stat: "2"
+    label: "TV stories, on NBC Los Angeles and Telemundo 52"
+  - stat: "7K+"
+    label: "followers on @LACityYouth, which I ran"
+  - stat: "5"
+    label: "team pitches I managed for Aluminate LA"
 summary: >
   From 2023 to 2025, I created the graphics for the recruitment of the
   Olivia E. Mitchell Youth Council and helped lead each cohort through monthly City of LA department

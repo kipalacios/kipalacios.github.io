@@ -6,6 +6,7 @@ position: 1
 photo: assets/img/klarissa-headshot.jpg
 photo_alt: Klarissa Palacios
 linkedin: https://www.linkedin.com/in/klarissa-palacios/
+resume: assets/docs/resume/klarissa-palacios-resume.pdf
 why_create:
   photo: assets/img/why-create.jpg
   photo_alt: Klarissa holding her camera outside, framing a shot

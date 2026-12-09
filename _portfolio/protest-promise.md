@@ -13,6 +13,12 @@ course_label: "Series"
 date_label: "June 2023"
 role: "Script Co-Writer"
 industry: ["Public Sector", "Broadcast &amp; Video"]
+at_a_glance_label: Results
+at_a_glance:
+  - stat: "29 min"
+    label: "episode I co-scripted"
+  - stat: "LA CityView 35"
+    label: "the City of Los Angeles's government channel"
 summary: >
   I co-wrote the script for this episode of Protest + Promise on LA CityView 35, the City of
   Los Angeles's government channel. Lisa Salazar, General Manager of the City's Youth Development

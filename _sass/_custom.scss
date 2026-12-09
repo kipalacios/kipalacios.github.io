@@ -1883,6 +1883,19 @@ a.button.client-delivery__download-cta {
     display: flex;
     flex-direction: column;
     align-items: center;
+    text-align: center;
+  }
+
+  /* "Results" / "In the Report" eyebrow over a Professional Work stat row. */
+  &__stats-label {
+    font-family: 'Glacial Indifference', sans-serif;
+    font-weight: 700;
+    font-size: 0.74em;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: $kppr-navy;
+    text-align: center;
+    margin: 0.4em 0 0.9em;
   }
 
   &__stat-num {
@@ -5698,7 +5711,8 @@ article.blog-post {
   gap: 0.8em;
 }
 
-a.button.home-intro__cta--outline {
+a.button.home-intro__cta--outline,
+a.button.about-hero__cta--outline {
   background: transparent;
   border: 2px solid $kppr-navy;
   color: $kppr-navy;

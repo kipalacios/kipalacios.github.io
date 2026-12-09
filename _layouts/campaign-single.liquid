@@ -28,6 +28,18 @@ empty sections. Every block is optional.
         {% if page.industry %}<span><strong>Industry</strong> {{ page.industry | join: ' &middot; ' }}</span>{% endif %}
       </div>
       {% if page.summary %}<p class="case-hero__summary">{{ page.summary }}</p>{% endif %}
+      {% comment %} Results row (`at_a_glance:` list of {stat, label}), same markup as campaign-hub. {% endcomment %}
+      {% if page.at_a_glance %}
+      {% if page.at_a_glance_label %}<p class="case-hero__stats-label">{{ page.at_a_glance_label }}</p>{% endif %}
+      <div class="case-hero__stats">
+        {% for item in page.at_a_glance %}
+        <div class="case-hero__stat">
+          <span class="case-hero__stat-num">{{ item.stat }}</span>
+          <span class="case-hero__stat-label">{{ item.label }}</span>
+        </div>
+        {% endfor %}
+      </div>
+      {% endif %}
       {% if page.concept_note %}<p class="case-hero__note">{{ page.concept_note }}</p>{% endif %}
     </div>
   </header>

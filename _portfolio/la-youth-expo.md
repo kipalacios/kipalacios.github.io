@@ -10,6 +10,16 @@ course: "LA Youth Expo, 2023&ndash;2025"
 course_label: "Event"
 role: "Branding, Graphic Design, Bilingual Copy (English &amp; Spanish) &amp; Stakeholder Engagement"
 industry: ["Public Sector", "Events &amp; Community Outreach"]
+at_a_glance_label: Results
+at_a_glance:
+  - stat: "3"
+    label: "citywide Youth Expos, 2023&ndash;2025"
+  - stat: "150+"
+    label: "community organizations connected across the 3 Expos"
+  - stat: "4,000+"
+    label: "attendees across the 3 Expos"
+  - stat: "20,000+"
+    label: "Southern California residents reached by digital campaigns"
 summary: >
   I designed the graphics and wrote the copy in English and Spanish for the 2023, 2024 and 2025
   events while managing stakeholder engagement with supporting City partners and community-based
