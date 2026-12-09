@@ -6812,3 +6812,11 @@ article.mm-report { float: none; border-bottom: 0; margin: 0 auto; }
 /* Home Featured Work: the carousel replaces the three-card strip. */
 .featured-work .work-highlights { max-width: 1040px; text-align: left; }
 .featured-work__more { margin: 1.8rem 0 0; text-align: center; }
+
+/* APA reference list on blog posts: hanging indent, smaller type. */
+.apa-references p {
+  padding-left: 2em;
+  text-indent: -2em;
+  font-size: 0.88em;
+  overflow-wrap: anywhere;
+}
