@@ -6958,3 +6958,245 @@ article.mm-report { float: none; border-bottom: 0; margin: 0 auto; }
     }
   }
 }
+
+/* ==========================================================================
+   Blog post photo spreads (travel posts). Markup in a post:
+   <figure class="post-spread post-spread--2"> <img…><img…> <figcaption>…</figcaption></figure>
+   --2 / --3: equal columns. --feature: one wide photo with two stacked beside it.
+   Wider than the 760px text column on desktop so photos get room to breathe.
+   ========================================================================== */
+article.blog-post .blog-post__content .post-spread {
+  display: grid;
+  gap: 8px;
+  margin: 2em -90px;
+  grid-template-columns: repeat(2, 1fr);
+
+  &--3 { grid-template-columns: repeat(3, 1fr); }
+  &--1 { grid-template-columns: 1fr; }
+
+  &--feature {
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    img:first-child { grid-row: 1 / span 2; }
+  }
+
+  img {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    margin: 0;
+    border-radius: 4px;
+    display: block;
+  }
+  &--1 img { aspect-ratio: 3 / 2; }
+  &--feature img { aspect-ratio: auto; }
+  &--feature img:first-child { aspect-ratio: 4 / 5; }
+
+  figcaption {
+    grid-column: 1 / -1;
+    font-family: 'Glacial Indifference', sans-serif;
+    font-size: 0.8em;
+    letter-spacing: 0.04em;
+    color: var(--meta);
+    text-align: center;
+    margin-top: 0.3em;
+  }
+
+  @media screen and (max-width: 940px) { margin-left: 0; margin-right: 0; }
+  @media screen and (max-width: $sm-break) {
+    gap: 6px;
+    &--3 { grid-template-columns: repeat(2, 1fr); img:nth-child(3) { grid-column: 1 / -1; aspect-ratio: 3 / 2; } }
+    &--feature { grid-template-columns: 1fr 1fr; grid-template-rows: auto;
+      img:first-child { grid-row: auto; grid-column: 1 / -1; aspect-ratio: 4 / 5; } img { aspect-ratio: 1; } }
+  }
+}
+
+/* Attribution line under a quote subheading in a blog post
+   (e.g. "Edward, Twilight (2008) · Day subtitle"). */
+article.blog-post .blog-post__content .post-quote-source {
+  margin: -0.3em 0 1.1em;
+  font-family: 'Glacial Indifference', sans-serif;
+  font-size: 0.82em;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--meta);
+  em { text-transform: none; font-style: italic; }
+}
+
+/* ==========================================================================
+   Interactive route map in travel posts (_includes/blog/route-map.html,
+   assets/js/route-map.js). Breaks out of the text column like .post-spread.
+   ========================================================================== */
+article.blog-post .blog-post__content .route-map {
+  margin: 2em -90px;
+
+  .route-map__days {
+    display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px;
+  }
+  .route-map__day {
+    --day-color: #{$kppr-navy};
+    font-family: 'Glacial Indifference', sans-serif;
+    font-weight: 700; font-size: 0.78em; letter-spacing: 0.05em; text-transform: uppercase;
+    padding: 0.45em 0.9em; border-radius: 999px; cursor: pointer;
+    border: 2px solid var(--day-color); background: transparent; color: var(--day-color);
+    &.is-active { background: var(--day-color); color: #fff; }
+    &:focus-visible { outline: 3px solid $kppr-gold; outline-offset: 2px; }
+  }
+  .route-map__canvas {
+    height: 520px; border-radius: 6px; overflow: hidden; z-index: 0;
+    background: #eef2f5;
+  }
+  .route-map__pin span {
+    display: flex; align-items: center; justify-content: center;
+    width: 26px; height: 26px; border-radius: 50%;
+    color: #fff; font: 700 12px/1 'Poppins', sans-serif;
+    border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.35);
+  }
+  .leaflet-popup-content { font-family: 'Poppins', sans-serif; font-size: 13px; line-height: 1.5; }
+
+  figcaption { margin-top: 0.8em; font-size: 0.85em; color: var(--meta); }
+  .route-map__list {
+    columns: 2; column-gap: 2em; margin: 0 0 0.6em 1.3em; padding: 0;
+    li { break-inside: avoid; margin-bottom: 0.3em; }
+  }
+  .route-map__credit { font-style: italic; }
+
+  @media screen and (max-width: 940px) { margin-left: 0; margin-right: 0; }
+  @media screen and (max-width: $sm-break) {
+    .route-map__canvas { height: 380px; }
+    .route-map__list { columns: 1; }
+  }
+}
+
+/* ------------------------------------------------------------------
+   Blog post media: carousels, video clips, gallery lightbox hooks,
+   booking button and Instagram embed (Twilight guide).
+   ------------------------------------------------------------------ */
+article.blog-post .blog-post__content {
+  [data-lightbox-item] { cursor: zoom-in; }
+
+  .post-carousel {
+    position: relative;
+    margin: 2em -90px;
+
+    &__track {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      &::-webkit-scrollbar { display: none; }
+
+      img {
+        flex: 0 0 auto;
+        width: 300px;
+        aspect-ratio: 4 / 5;
+        object-fit: cover;
+        border-radius: 6px;
+        scroll-snap-align: start;
+        margin: 0;
+      }
+    }
+
+    &__arrow {
+      position: absolute;
+      top: calc(50% - 1.6em);
+      transform: translateY(-50%);
+      z-index: 2;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 0;
+      background: rgba(255, 255, 255, 0.92);
+      color: #304355;
+      font-size: 28px;
+      line-height: 1;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+      cursor: pointer;
+      &--prev { left: 10px; }
+      &--next { right: 10px; }
+      &:disabled { opacity: 0.35; cursor: default; }
+    }
+
+    figcaption {
+      font-size: 0.85em;
+      color: var(--meta);
+      text-align: center;
+      margin-top: 0.6em;
+    }
+    &__hint { display: block; font-size: 0.9em; opacity: 0.8; }
+  }
+
+  .post-video {
+    margin: 2em auto;
+    max-width: 360px;
+    text-align: center;
+
+    video {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: cover;
+      border-radius: 6px;
+      background: #000;
+      display: block;
+    }
+    figcaption { font-size: 0.85em; color: var(--meta); margin-top: 0.6em; }
+  }
+
+  .post-media-pair {
+    margin: 2em 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    align-items: stretch;
+
+    > figure { margin: 0; max-width: none; }
+    > figure.post-video video { height: 100%; }
+    > figure img, > figure video { width: 100%; height: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 6px; }
+    .post-spread__caption, .post-media-pair__caption {
+      grid-column: 1 / -1;
+      font-size: 0.85em;
+      color: var(--meta);
+      text-align: center;
+      margin: 0.2em 0 0;
+    }
+  }
+
+  .post-cta {
+    text-align: center;
+    margin: 1.5em 0 2em;
+
+    &__button {
+      display: inline-block;
+      background: #304355;
+      color: #fff;
+      border: 0;
+      border-radius: 999px;
+      padding: 0.8em 1.8em;
+      font-family: 'Glacial Indifference', sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      transition: background 0.2s;
+      &:hover, &:focus { background: #3D6EA6; color: #fff; }
+    }
+  }
+
+  .post-embed {
+    margin: 2em auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    figcaption { font-size: 0.85em; color: var(--meta); margin-top: 0.6em; text-align: center; }
+  }
+}
+
+@media (max-width: 900px) {
+  article.blog-post .blog-post__content .post-carousel { margin: 2em 0; }
+}
+@media (max-width: 600px) {
+  article.blog-post .blog-post__content .post-carousel__track img { width: 78vw; }
+  article.blog-post .blog-post__content .post-carousel__arrow { display: none; }
+}

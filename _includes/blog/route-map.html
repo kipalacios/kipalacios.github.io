@@ -1,0 +1,25 @@
+{% comment %}
+Interactive route map for a travel post.
+Usage in a post:  {% include blog/route-map.html map="twilight" %}
+Data: _data/maps/<map>.json  { title, stops:[{n,day,name,lat,lng,note,scene}], routes:{day:[[lat,lng],...]}, days:[{day,label,title,color,dashed}] }
+Leaflet + OpenStreetMap tiles load only on pages that include this. The numbered stop
+list under the map is the accessible, no-JavaScript version of the same route.
+{% endcomment %}
+{% assign m = site.data.maps[include.map] %}
+<figure class="route-map" data-route-map="{{ include.map }}">
+  <div class="route-map__days" role="group" aria-label="Show one day of the route">
+    <button type="button" class="route-map__day is-active" data-day="all">Whole trip</button>
+    {% for d in m.days %}<button type="button" class="route-map__day" data-day="{{ d.day }}" style="--day-color: {{ d.color }}">{{ d.label }}</button>{% endfor %}
+  </div>
+  <div class="route-map__canvas" id="route-map-{{ include.map }}" role="region" aria-label="{{ m.title }}, interactive map"></div>
+  <figcaption>
+    <ol class="route-map__list">
+      {% for s in m.stops %}<li><strong>{{ s.name }}</strong> (Day {{ s.day }}): {{ s.note }}</li>{% endfor %}
+    </ol>
+    <span class="route-map__credit">Driving routes are approximate. Day 4 was by light rail.</span>
+  </figcaption>
+  <script type="application/json" class="route-map__data">{{ m | jsonify }}</script>
+</figure>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
+<script src="{{ '/assets/js/route-map.js' | relative_url }}" defer></script>
