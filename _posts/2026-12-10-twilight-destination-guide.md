@@ -1,6 +1,6 @@
 ---
 title: "A Twilight Lover's Guide to the Pacific Northwest: Portland to Forks in Four Days"
-category: Lifestyle
+category: Travel & Hospitality
 cover: /assets/img/blog/twilight/hoh-road.jpg
 cover_alt: "Standing on a leaf-covered road under moss-draped maples in the Hoh Rain Forest"
 description: A four-day road trip from Portland, Oregon to Forks, Washington, built around Twilight filming locations, rainforest trails and the Pacific coast.

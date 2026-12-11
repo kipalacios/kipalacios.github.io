@@ -9,4 +9,5 @@ subtitle: Notes on PR, communications, and creating more than you consume.
 categories_order:
   - Lifestyle
   - PR & Comms
+  - Travel & Hospitality
 ---
