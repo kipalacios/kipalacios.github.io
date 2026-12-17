@@ -7200,3 +7200,71 @@ article.blog-post .blog-post__content {
   article.blog-post .blog-post__content .post-carousel__track img { width: 78vw; }
   article.blog-post .blog-post__content .post-carousel__arrow { display: none; }
 }
+
+/* ------------------------------------------------------------------
+   Blog lead card, centered: cover on top, story centered beneath
+   (desktop; phones already stack it).
+   ------------------------------------------------------------------ */
+@media screen and (min-width: $sm-break + 1) {
+  .blog-index.blog-index--list .blog-card.is-lead {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    max-width: 860px;
+    margin: 0 auto;
+    gap: 1.6rem;
+
+    .blog-card__image-wrap { width: 100%; }
+    .blog-card__image-wrap img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+    .blog-card__body { max-width: 720px; }
+    .blog-card__kicker { justify-content: center; }
+  }
+}
+
+/* ------------------------------------------------------------------
+   Wide blog post (front matter layout_wide: true): a roomier text
+   column, and photo spreads that break out further.
+   ------------------------------------------------------------------ */
+article.blog-post.blog-post--wide {
+  max-width: 1000px;
+
+  .blog-post__cover img { max-height: 620px; }
+
+  @media screen and (min-width: 1200px) {
+    .blog-post__content .post-spread,
+    .blog-post__content .post-carousel,
+    .blog-post__content .route-map { margin-left: -100px; margin-right: -100px; }
+  }
+}
+
+/* Side-by-side block: paragraph(s) on one side, a photo or video on the other.
+   <div class="post-split [post-split--reverse]">
+     <div class="post-split__text" markdown="1">…</div>
+     <figure class="post-video post-split__media">…</figure>
+   </div> */
+article.blog-post .blog-post__content .post-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 2.4rem;
+  align-items: center;
+  margin: 2.2em 0;
+
+  &--reverse {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+    .post-split__media { order: -1; }
+  }
+
+  .post-split__text > :last-child { margin-bottom: 0; }
+
+  .post-split__media {
+    margin: 0;
+    max-width: none;
+    video { max-height: 640px; }
+  }
+
+  @media screen and (max-width: $sm-break) {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+    .post-split__media { order: 0; max-width: 360px; margin: 0 auto; }
+  }
+}

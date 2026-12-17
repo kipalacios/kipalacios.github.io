@@ -9,7 +9,7 @@ A single blog post. Front matter it reads (see _templates/new-post.md):
 {% endcomment %}
 {% assign words = content | strip_html | number_of_words %}
 {% assign minutes = words | divided_by: 200 | at_least: 1 %}
-<article class="blog-post">
+<article class="blog-post{% if page.layout_wide %} blog-post--wide{% endif %}">
     <header class="blog-post__header">
         <a class="blog-post__back" href="{{ '/blog/' | relative_url }}">&larr; All posts</a>
         <h1 class="blog-post__title">{{ page.title }}</h1>

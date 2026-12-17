@@ -1,7 +1,9 @@
 ---
 title: "A Twilight Lover's Guide to the Pacific Northwest: Portland to Forks in Four Days"
 category: Travel & Hospitality
+layout_wide: true
 cover: /assets/img/blog/twilight/hoh-road.jpg
+thumbnail: /assets/img/blog/twilight/share-card.jpg
 cover_alt: "Standing on a leaf-covered road under moss-draped maples in the Hoh Rain Forest"
 description: A four-day road trip from Portland, Oregon to Forks, Washington, built around Twilight filming locations, rainforest trails and the Pacific coast.
 ---
@@ -48,11 +50,16 @@ With no reservation, we explored a trail in a nearby neighborhood while we waite
 
 <p class="post-quote-source" markdown="span">Edward on vampire baseball, *Twilight* (Meyer, 2005)</p>
 
+<div class="post-split">
+<div class="post-split__text" markdown="1">
+
 The falls are the backdrop for the Cullens' thunderstorm baseball game in *Twilight* ([Seattle Refined, n.d.](https://seattlerefined.com/travel/13-twilight-film-locations-you-can-visit-in-real-life)). We arrived in the late afternoon and stayed until the light went. In fall you don't need the summer timed-use permit, but check the U.S. Forest Service site before you go.
 
-<figure class="post-spread post-spread--feature" data-lightbox-set><img src="/assets/img/blog/twilight/multnomah-falls.jpg" alt="Multnomah Falls in October, framed by fall color" loading="lazy" data-lightbox-item><img src="/assets/img/blog/twilight/multnomah-sign.jpg" alt="Our group at the Multnomah Falls sign" loading="lazy" data-lightbox-item><img src="/assets/img/blog/twilight/multnomah-friends.jpg" alt="Three friends hugging in front of Multnomah Falls" loading="lazy" data-lightbox-item><figcaption>Multnomah Falls, with the whole crew</figcaption></figure>
+</div>
+<figure class="post-video post-split__media"><video controls muted loop playsinline preload="none" poster="/assets/video/blog/twilight/multnomah-falls.jpg" aria-label="Short video of friends laughing in front of Multnomah Falls"><source src="/assets/video/blog/twilight/multnomah-falls.mp4" type="video/mp4"></video><figcaption>At the falls</figcaption></figure>
+</div>
 
-<figure class="post-video"><video controls muted loop playsinline preload="none" poster="/assets/video/blog/twilight/multnomah-falls.jpg" aria-label="Short video of friends laughing in front of Multnomah Falls"><source src="/assets/video/blog/twilight/multnomah-falls.mp4" type="video/mp4"></video><figcaption>At the falls</figcaption></figure>
+<figure class="post-spread post-spread--feature" data-lightbox-set><img src="/assets/img/blog/twilight/multnomah-falls.jpg" alt="Multnomah Falls in October, framed by fall color" loading="lazy" data-lightbox-item><img src="/assets/img/blog/twilight/multnomah-sign.jpg" alt="Our group at the Multnomah Falls sign" loading="lazy" data-lightbox-item><img src="/assets/img/blog/twilight/multnomah-friends.jpg" alt="Three friends hugging in front of Multnomah Falls" loading="lazy" data-lightbox-item><figcaption>Multnomah Falls, with the whole crew</figcaption></figure>
 
 <figure class="post-carousel" data-scroll-carousel data-lightbox-set><button type="button" class="post-carousel__arrow post-carousel__arrow--prev" data-scroll-prev aria-label="Previous photos" hidden>&lsaquo;</button><div class="post-carousel__track" data-scroll-track role="region" aria-label="Columbia River Gorge photos" tabindex="0"><img src="/assets/img/blog/twilight/multnomah-bridge-view.jpg" alt="Two friends hugging below the Benson Bridge at Multnomah Falls" loading="lazy" data-lightbox-item><img src="/assets/img/blog/twilight/gorge-view.jpg" alt="Evergreen hills along the Columbia River Gorge" loading="lazy" data-lightbox-item><img src="/assets/img/blog/twilight/gorge-road.jpg" alt="A two-lane road through tall evergreens in the Columbia River Gorge" loading="lazy" data-lightbox-item></div><button type="button" class="post-carousel__arrow post-carousel__arrow--next" data-scroll-next aria-label="More photos" hidden>&rsaquo;</button><figcaption>The Columbia River Gorge <span class="post-carousel__hint">Swipe or tap a photo to open the gallery.</span></figcaption></figure>
 
@@ -88,21 +95,31 @@ Kalaloch (pronounced "CLAY-lock") sits inside Olympic National Park, on a bluff 
 
 <figure class="post-spread post-spread--2" data-lightbox-set><img src="/assets/img/blog/twilight/kalaloch-mirror-selfie.jpg" alt="Three friends taking a mirror selfie inside the cabin" loading="lazy" data-lightbox-item><img src="/assets/img/blog/twilight/kalaloch-group-selfie.jpg" alt="A group selfie in front of Kalaloch Lodge" loading="lazy" data-lightbox-item><figcaption>Cabin for six</figcaption></figure>
 
+<div class="post-split post-split--reverse">
+<div class="post-split__text" markdown="1">
+
 As soon as we dropped our bags, we headed out to Ruby Beach, a short drive north, and the Tree of Life, a Sitka spruce clinging to a gully the creek has carved out from under it, just steps from the Kalaloch campground. Then we caught the sunset from the bluff: driftwood logs piled along the sand and nothing but ocean in front of us.
 
-<figure class="post-video"><video controls muted loop playsinline preload="none" poster="/assets/video/blog/twilight/kalaloch-beach-path.jpg" aria-label="Short video walking down a trail toward the ocean at Kalaloch"><source src="/assets/video/blog/twilight/kalaloch-beach-path.mp4" type="video/mp4"></video><figcaption>The trail down to the beach below the lodge</figcaption></figure>
+</div>
+<figure class="post-video post-split__media"><video controls muted loop playsinline preload="none" poster="/assets/video/blog/twilight/kalaloch-beach-path.jpg" aria-label="Short video walking down a trail toward the ocean at Kalaloch"><source src="/assets/video/blog/twilight/kalaloch-beach-path.mp4" type="video/mp4"></video><figcaption>The trail down to the beach below the lodge</figcaption></figure>
+</div>
 
 <figure class="post-spread post-spread--2" data-lightbox-set><img src="/assets/img/blog/twilight/kalaloch-bluff-sunset-1.jpg" alt="A friend smiling against the fence on the Kalaloch bluff at sunset, driftwood beach behind" loading="lazy" data-lightbox-item><img src="/assets/img/blog/twilight/kalaloch-bluff-sunset-2.jpg" alt="A friend in a cream cardigan smiling over her shoulder on the Kalaloch bluff at sunset" loading="lazy" data-lightbox-item><figcaption>Sunset from the bluff at Kalaloch</figcaption></figure>
 
 <figure class="post-video"><video controls muted loop playsinline preload="none" poster="/assets/video/blog/twilight/kalaloch-sunset.jpg" aria-label="Short video of the sunset over the driftwood beach from the Kalaloch bluff"><source src="/assets/video/blog/twilight/kalaloch-sunset.mp4" type="video/mp4"></video><figcaption>The sky over the driftwood beach</figcaption></figure>
 
+<div class="post-split">
+<div class="post-split__text" markdown="1">
+
 Before we left Oregon, we stopped at a local grocery store for canned soup and everything we needed for grilled cheese, pancakes and s'mores. We cooked in the cabin during our overnight stay. Dinner was soup and grilled cheese, followed by s'mores right in the cabin: the perfect cozy night in. Breakfast was pancakes and scrambled eggs to fuel us for heading out bright and early on our hike.
+
+</div>
+<figure class="post-video post-split__media"><video controls muted loop playsinline preload="none" poster="/assets/video/blog/twilight/kalaloch-wood-stove.jpg" aria-label="Short video of a fire crackling in the cabin's cast-iron wood stove"><source src="/assets/video/blog/twilight/kalaloch-wood-stove.mp4" type="video/mp4"></video><figcaption>The cast-iron wood stove doing its thing</figcaption></figure>
+</div>
 
 <figure class="post-spread post-spread--feature" data-lightbox-set><img src="/assets/img/blog/twilight/kalaloch-smores.jpg" alt="Roasting a marshmallow in front of the cabin's cast-iron wood stove" loading="lazy" data-lightbox-item><img src="/assets/img/blog/twilight/kalaloch-cabin-outside.jpg" alt="The outside of our cabin at Kalaloch Lodge, with blue trim and a front porch bench" loading="lazy" data-lightbox-item><img src="/assets/img/blog/twilight/kalaloch-pancakes.jpg" alt="Pancakes, berries and syrup on the cabin table for breakfast" loading="lazy" data-lightbox-item><figcaption>“cabin for six pls!!!” S'mores by the cast-iron wood stove, our cabin, and pancakes before the hike</figcaption></figure>
 
 <figure class="post-spread post-spread--2" data-lightbox-set><img src="/assets/img/blog/twilight/kalaloch-fireplace.jpg" alt="Two friends sitting by the cast-iron wood stove with s'mores" loading="lazy" data-lightbox-item><img src="/assets/img/blog/twilight/kalaloch-wood-stove.jpg" alt="The cabin's cast-iron wood stove glowing next to a stack of firewood" loading="lazy" data-lightbox-item><figcaption>The perfect cozy night in</figcaption></figure>
-
-<figure class="post-video"><video controls muted loop playsinline preload="none" poster="/assets/video/blog/twilight/kalaloch-wood-stove.jpg" aria-label="Short video of a fire crackling in the cabin's cast-iron wood stove"><source src="/assets/video/blog/twilight/kalaloch-wood-stove.mp4" type="video/mp4"></video><figcaption>The cast-iron wood stove doing its thing</figcaption></figure>
 
 <figure class="post-carousel" data-scroll-carousel data-lightbox-set><button type="button" class="post-carousel__arrow post-carousel__arrow--prev" data-scroll-prev aria-label="Previous photos" hidden>&lsaquo;</button><div class="post-carousel__track" data-scroll-track role="region" aria-label="Pancake breakfast photos" tabindex="0"><img src="/assets/img/blog/twilight/film-kalaloch-pancakes-stove.jpg" alt="Flipping pancakes on the cabin stove, shot on film" loading="lazy" data-lightbox-item><img src="/assets/img/blog/twilight/film-kalaloch-pancakes.jpg" alt="Two friends holding a stack of pancakes in the cabin, shot on film" loading="lazy" data-lightbox-item><img src="/assets/img/blog/twilight/film-kalaloch-breakfast.jpg" alt="Pancakes and breakfast spread at the cabin table, shot on film" loading="lazy" data-lightbox-item></div><button type="button" class="post-carousel__arrow post-carousel__arrow--next" data-scroll-next aria-label="More photos" hidden>&rsaquo;</button><figcaption>Pancakes and scrambled eggs before the hike, shot on film <span class="post-carousel__hint">Swipe or tap a photo to open the gallery.</span></figcaption></figure>
 
@@ -176,9 +193,14 @@ In the story, this is where Edward rescues Bella in a dark alley and then takes 
 
 From our hotel near the airport, we took the Link light rail into the city. The trains pass right by Lumen Field. We grabbed coffee and walked to Seattle Center for the Space Needle. Since it was Sunday, we went to church at <a href="https://www.downtowncornerstone.org/" target="_blank" rel="noopener">Downtown Cornerstone Church Seattle</a>, a short walk from Pike Place Market, and then spent the rest of the afternoon at the market.
 
+<div class="post-split post-split--reverse">
+<div class="post-split__text" markdown="1">
+
 I enjoy visiting churches and other congregations when I travel. While I'm established at my church in Los Angeles, I love getting to be the "first-time guest" again. I especially enjoyed their rendition of one of my favorite hymns, "How Great Thou Art," which sounded like it had a country twang.
 
-<figure class="post-video"><video controls muted loop playsinline preload="none" poster="/assets/video/blog/twilight/seattle-church.jpg" aria-label="Short video of the worship service at Downtown Cornerstone Church in Seattle"><source src="/assets/video/blog/twilight/seattle-church.mp4" type="video/mp4"></video><figcaption>Sunday service at Downtown Cornerstone Church</figcaption></figure>
+</div>
+<figure class="post-video post-split__media"><video controls muted loop playsinline preload="none" poster="/assets/video/blog/twilight/seattle-church.jpg" aria-label="Short video of the worship service at Downtown Cornerstone Church in Seattle"><source src="/assets/video/blog/twilight/seattle-church.mp4" type="video/mp4"></video><figcaption>Sunday service at Downtown Cornerstone Church</figcaption></figure>
+</div>
 
 
 <figure class="post-spread post-spread--2" data-lightbox-set><img src="/assets/img/blog/twilight/pike-place-flowers.jpg" alt="Holding a bouquet from the flower stalls at Pike Place Market" loading="lazy" data-lightbox-item><img src="/assets/img/blog/twilight/pike-place-market.jpg" alt="Two friends under the Public Market sign" loading="lazy" data-lightbox-item><figcaption>Flowers and the famous sign at Pike Place Market</figcaption></figure>
