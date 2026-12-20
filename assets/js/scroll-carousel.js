@@ -12,6 +12,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var track = root.querySelector('[data-scroll-track]');
     var prevBtn = root.querySelector('[data-scroll-prev]');
     var nextBtn = root.querySelector('[data-scroll-next]');
+    var count = root.querySelector('[data-scroll-count]');
     if (!track) return;
 
     function step() {
@@ -32,6 +33,11 @@ document.addEventListener('DOMContentLoaded', function () {
         nextBtn.hidden = !overflowing;
         nextBtn.disabled = track.scrollLeft >= max - 4;
       }
+      // Optional "3 / 12" counter for galleries that show one slide at a time.
+      if (count) {
+        var total = track.children.length;
+        count.textContent = Math.min(total, Math.round(track.scrollLeft / step()) + 1) + ' / ' + total;
+      }
     }
 
     if (prevBtn) {
@@ -50,7 +56,9 @@ document.addEventListener('DOMContentLoaded', function () {
     // nothing — but only when the row actually has somewhere to go, and
     // only for deltaY so a genuine horizontal trackpad swipe (deltaX) still
     // passes through untouched.
-    track.addEventListener('wheel', function (event) {
+    // Galleries beside blog text opt out (data-scroll-no-wheel) so scrolling
+    // down the page never gets stuck on a photo.
+    if (!root.hasAttribute('data-scroll-no-wheel')) track.addEventListener('wheel', function (event) {
       var max = track.scrollWidth - track.clientWidth;
       if (max <= 4) return;
       if (Math.abs(event.deltaY) <= Math.abs(event.deltaX)) return;

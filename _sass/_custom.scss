@@ -7063,7 +7063,7 @@ article.blog-post .blog-post__content .route-map {
   }
   .route-map__credit { font-style: italic; }
 
-  @media screen and (max-width: 940px) { margin-left: 0; margin-right: 0; }
+  @media screen and (max-width: 1100px) { margin-left: 0; margin-right: 0; }
   @media screen and (max-width: $sm-break) {
     .route-map__canvas { height: 380px; }
     .route-map__list { columns: 1; }
@@ -7193,7 +7193,7 @@ article.blog-post .blog-post__content {
   }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
   article.blog-post .blog-post__content .post-carousel { margin: 2em 0; }
 }
 @media (max-width: 600px) {
@@ -7266,5 +7266,83 @@ article.blog-post .blog-post__content .post-split {
     grid-template-columns: 1fr;
     gap: 1.2rem;
     .post-split__media { order: 0; max-width: 360px; margin: 0 auto; }
+  }
+}
+
+/* One gallery per section beside its text (travel posts): a .post-split
+   whose media is a .post-carousel showing one slide at a time. The gallery
+   stays in view while longer text scrolls past it. */
+article.blog-post .blog-post__content {
+  .post-split--gallery {
+    gap: 2rem;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
+    &.post-split--reverse { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); }
+
+    .post-carousel {
+      margin: 0;
+      min-width: 0;
+      align-self: start;
+      position: sticky;
+      top: 90px;
+
+      &__stage { position: relative; }
+      &__arrow { top: 50%; display: block; &[hidden] { display: none; } }
+      &__track {
+        gap: 0;
+        border-radius: 6px;
+        img, video {
+          flex: 0 0 100%;
+          width: 100%;
+          max-width: none;
+          max-height: none;
+          aspect-ratio: 4 / 5;
+          object-fit: cover;
+          border-radius: 0;
+          margin: 0;
+          scroll-snap-align: start;
+          scroll-snap-stop: always;
+        }
+        // Whole frame for wide photos and tall clips, so nobody is cropped out.
+        img.is-landscape { object-fit: contain; background: #eef2f5; }
+        video { object-fit: contain; background: #000; }
+      }
+      &__count {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        padding: 0.25em 0.7em;
+        border-radius: 999px;
+        background: rgba(48, 67, 85, 0.85);
+        color: #fff;
+        font-size: 0.75em;
+        line-height: 1.4;
+        pointer-events: none;
+      }
+    }
+
+    @media screen and (max-width: $sm-break) {
+      &, &.post-split--reverse { grid-template-columns: minmax(0, 1fr); }
+      .post-carousel { position: static; width: 100%; max-width: 420px; margin: 0 auto; }
+    }
+  }
+
+  .post-carousel--film .post-carousel__track img { aspect-ratio: 3 / 2; }
+}
+
+/* Row of Instagram embeds at the end of a travel post. */
+article.blog-post .blog-post__content .post-carousel--embeds {
+  .post-carousel__track { align-items: flex-start; gap: 14px; }
+  // Clear of Instagram's own in-post arrows.
+  @media screen and (min-width: 1200px) {
+    .post-carousel__arrow--prev { left: -54px; }
+    .post-carousel__arrow--next { right: -54px; }
+  }
+  @media screen and (max-width: 1199px) {
+    .post-carousel__arrow { top: auto; bottom: 0; transform: none; }
+  }
+  .embed-mount { flex: 0 0 326px; max-width: 326px; scroll-snap-align: start; }
+  @media screen and (max-width: 600px) {
+    .embed-mount { flex-basis: 86%; min-width: 0; }
+    .instagram-media { min-width: 0 !important; }
   }
 }
